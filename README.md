@@ -340,9 +340,9 @@ Suggestions and improvements are welcome. Feel free to open an issue or send a p
 
 **Muhammad Taha**
 
-- Kaggle: `<add your Kaggle profile link>`
-- GitHub: [`<add your GitHub profile link>`](https://github.com/muhammadtaha-ai-ml)
-- LinkedIn: `<add your LinkedIn profile link>`
+- Kaggle: (https://www.kaggle.com/muhammadtahaai)
+- GitHub: (https://github.com/muhammadtaha-ai-ml)
+- LinkedIn: (https://linkedin.com/in/muhammadtaha-ai-ml)
 
 ---
 
